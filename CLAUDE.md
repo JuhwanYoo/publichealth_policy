@@ -110,3 +110,8 @@ Anthropic API는 쓰지 않는다 (사용자가 과금을 원치 않음). `polic
 - 소스 추가는 `config/sources.yaml` (kind: rss / pubmed / html_list). 일반 언론 사전 필터 키워드와 언론 공통 제외 키워드(`exclude:`)는 `config/keywords.yaml`.
 - 리포트에 싣는 중요도 문턱은 `src/policybrief/render.py`의 `MIN_IMPORTANCE`(기본 3).
 - 피드 상태 점검은 Actions `mode=check` (샌드박스에서는 네트워크가 막혀 `check-feeds`가 전부 실패한다).
+
+## 진행 중인 연구 (브리핑과 별개)
+
+- 응급의료 지역 완결성 연구: `research/emergency-regional-completeness/HANDOFF.md` 를 먼저 읽는다.
+  "응급의료 연구 이어서 해줘" 같은 요청을 받으면 이 문서의 9장 '다음 세션에서 할 일'부터 진행한다. 산출물은 같은 폴더에 둔다.
