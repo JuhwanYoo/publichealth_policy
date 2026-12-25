@@ -77,6 +77,11 @@ Anthropic API는 쓰지 않는다 (사용자가 과금을 원치 않음). `polic
    - `main`에 `data/items/**`가 푸시되면 `Deploy site` 워크플로가 Pages를 다시 배포한다.
 8. 사용자에게 결과를 짧게 보고: 기간, 이슈 N건(중요도 3 이상)/총 M건, 핵심 이슈 제목들, 국내·해외 흐름 한 줄씩, 연구 주제 제목들,
    수집이 빠진 날짜와 실패한 소스.
+   **링크를 항상 함께 보여준다 (사용자 요청 2026-12-25).** 보고 맨 위에 사이트 페이지
+   `https://juhwanyoo.github.io/publichealth_policy/archive/D.html`과 GitHub 리포트
+   `https://github.com/JuhwanYoo/publichealth_policy/blob/main/reports/D.md`를 걸고,
+   핵심 이슈마다 대표 기사 1건, 주목할 논문마다 PubMed 링크를 마크다운 링크로 붙인다.
+   URL은 `data/items/D.json`의 `items[].item.url`에서 가져온다.
 
 ### 일간 브리핑이 필요할 때 ("N월 N일 브리핑 만들어줘")
 
